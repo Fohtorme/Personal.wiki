@@ -1,6 +1,6 @@
 # Github
 * git clone
-..* Clone a git repository;
+   * Clone a git repository;
 * git pull
 ** Update local folder with git changes;
 * git add [files]
