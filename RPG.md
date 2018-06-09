@@ -1,8 +1,13 @@
 # Dados gerais
+
 Personagem: Jubileu
+
 Level: 7
+
 Raça: Gnomo
+
 Classe: Clérigo
+
 
 # Magias
 ## Truque
