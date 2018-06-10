@@ -10,7 +10,9 @@ Classe: Clérigo
 
 Bônus de proficiência: +3
 
+Pontos de vida: 41
 
+# Itens
 
 # Magias, talentos e habilidades
 ## Passivas
