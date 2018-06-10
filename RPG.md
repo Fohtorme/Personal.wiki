@@ -10,7 +10,7 @@ Classe: Clérigo
 
 Bônus de proficiência: +3
 
-Pontos de vida: 41
+Pontos de vida: 43
 
 # Status
 * Força: 12 (+1)
