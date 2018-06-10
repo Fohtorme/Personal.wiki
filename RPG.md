@@ -12,6 +12,14 @@ Bônus de proficiência: +3
 
 Pontos de vida: 41
 
+# Status
+* Força: 12 (+1)
+* Destreza: 14 (+2)
+* Constituição: 14 (+2)
+* Inteligência: 12 (+1)
+* Sabedoria: 16 (+3)
+* Carisma:  15 (+2)
+
 # Itens
 
 # Magias, talentos e habilidades
