@@ -20,7 +20,7 @@ Bônus de proficiência: +3
 * TALENTO - CURANDEIRO: Não só estabiliza criaturas com o kit médico, mas as faz voltar para 1 PV. Pode usar uma ação com o kit para recuperar 1d6+4+lvl do alvo em PVs;
 
 ## Especial
-Floating hand
+* Floating hand
 
 ## Truques
 Total: 4
