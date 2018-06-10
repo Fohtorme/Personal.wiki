@@ -20,8 +20,6 @@ Pontos de vida: 41
 * Sabedoria: 16 (+3)
 * Carisma:  15 (+2)
 
-# Itens
-
 # Magias, talentos e habilidades
 ## Passivas
 * Expulsar Morto-vivo: Mortos-vivos a até 9m de você fazem TR SAB (CD 14). Falhando ficam amedrontados. Se o morto-vivo que falhar no teste tiver ND<=1/2, ele é destruído;
