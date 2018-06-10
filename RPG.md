@@ -17,7 +17,7 @@ Bônus de proficiência: +3
 * Expulsar Morto-vivo: Mortos-vivos a até 9m de você fazem TR SAB (CD 14). Falhando ficam amedrontados. Se o morto-vivo que falhar no teste tiver ND<=1/2, ele é destruído;
 * Preservar Vida(1/dia): Gasta uma ação para distribuir PVs iguais a 5xlvl de clérigo (35). Criaturas devem estar a até 9m de você e não podem  recuperar mais que a metade do total de PVs;
 * Quando usar uma magia de cura em outra criatura, recupere pontos de vida iguais a 2 + nível da magia.
-*TALENTO - CURANDEIRO: Não só estabiliza criaturas com o kit médico, mas as faz voltar para 1 PV. Pode usar uma ação com o kit para recuperar 1d6+4+lvl do alvo em PVs;
+* TALENTO - CURANDEIRO: Não só estabiliza criaturas com o kit médico, mas as faz voltar para 1 PV. Pode usar uma ação com o kit para recuperar 1d6+4+lvl do alvo em PVs;
 
 ## Especial
 Floating hand
