@@ -15,7 +15,7 @@ Bônus de proficiência: +3
 # Magias
 ## Passivas
 * Expulsar Morto-vivo: Mortos-vivos a até 9m de você fazem TR SAB (CD 14). Falhando ficam amedrontados. Se o morto-vivo que falhar no teste tiver ND<=1/2, ele é destruído;
-* Preservar Vida(1/dia): Gasta uma ação para distribuir PVs iguais a 5xlvl de clérigo (25). Criaturas devem estar a até 9m de você e não podem  recuperar mais que a metade do total de PVs;
+* Preservar Vida(1/dia): Gasta uma ação para distribuir PVs iguais a 5xlvl de clérigo (35). Criaturas devem estar a até 9m de você e não podem  recuperar mais que a metade do total de PVs;
 * Quando usar uma magia de cura em outra
 criatura, recupere pontos de vida iguais a 2 +
 nível da magia.
