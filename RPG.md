@@ -49,11 +49,7 @@ Total: 3
 
 ## 4º nível
 Total: 1
-* **Arma espiritual**
-* **Restauração menor**
-* Ajuda
-* Habilidade melhorada
-* Descanso tranquilo
+* Localizar criatura
 
 # Referências
 [Drive do Vinicius](https://drive.google.com/drive/folders/0B763b2LwzE8TMFl0UVhqQWZIcWc)
