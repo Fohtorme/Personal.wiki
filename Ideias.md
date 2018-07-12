@@ -14,7 +14,7 @@ There is two kinds of "classes", the **personality** and the **object**. In the 
 > textColor(white);  
 > }
 >
-> // Product maintenance object traits 
+> // Product maintenance object traits  
 > // Obs: If you don't want some trait, you should specify, something like that  
 > import Maintenance.manipulateData();       
 > import DarkTheme*;  
