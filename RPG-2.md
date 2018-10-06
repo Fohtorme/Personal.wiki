@@ -75,7 +75,7 @@ ainda o seu bônus de proficiência.
 descanso curto, faz uma canção. Você e
 qualquer criatura que possa lhe ouvir
 recupera 1d6 
-*Especialista: Escolha duas pericias que
+* Especialista: Escolha duas pericias que
 seja proficiente. Seu bônus de
 proficiência é dobrado em qualquer teste
 de resistência usando uma delas. 
