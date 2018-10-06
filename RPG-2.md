@@ -10,7 +10,7 @@ Classe: Bardo
 
 Bônus de proficiência: +3
 
-Pontos de vida: 8 + mod Const. * lvl + 5 * (lvl -1)
+Pontos de vida: 45
 
 # Status
 * Força: 8 (-1)
