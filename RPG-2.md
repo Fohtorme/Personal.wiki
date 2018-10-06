@@ -12,6 +12,8 @@ Bônus de proficiência: +3
 
 Pontos de vida: 45
 
+Classe de armadura: ??
+
 # Status
 * Força: 8 (-1)
 * Destreza: 15 + 1 (+3)
@@ -19,6 +21,26 @@ Pontos de vida: 45
 * Inteligência: 9 + 1 (0)
 * Sabedoria: 9 (-1)
 * Carisma:  16 (+3)
+
+# Pericias: 
+* Acrobacia (Des)
+* Adestrar Animais (Sab)
+* Arcanismo (Int)
+* Atletismo (For)
+* Enganação (Car) (X) (Especialista - Dobra bonus)
+* Furtividade (Des) (X)
+* História (Int)
+* Intimidação (Car)
+* Intuição (Sab)
+* Investigação (Int)
+* Medicina (Sab)
+* Natureza (Int)
+* Percepção (Sab)
+* Performance (Car)
+* Persuasão (Car) (X) (Especialista - Dobra bonus)
+* Prestidigitação (Des)
+* Religião (Int)
+* Sobrevivência (Sab)
 
 # Magias, talentos e habilidades
 ## Passivas
@@ -97,8 +119,6 @@ incluindo esta, e adicione às conhecidas.
 Devem ser de um nível você possa conjurar.
 Contam como magias de bardo e são incluídas
 no numero de magias conhecidas.
-
-* OOOOOOOOOOOOOOOOOOOO COLOCAR AS PERICIAS AQUIIIIIIIIIII OOOOOOOOOOOOO
 
 
 ## Especial
