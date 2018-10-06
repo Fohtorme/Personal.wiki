@@ -167,6 +167,42 @@ duração da magia, o efeito da magia é encerrado.
 
 ## 3º nível
 Total: 3
+Pequeno refugio de Leomund: Uma cúpula de força imóvel, dentro de um raio de 3 metros (2
+quadrados), surge, cercando e cobrindo o jogador, e permanece
+assim imóvel enquanto a magia durar. A magia se encerra se o
+jogador deixar a área.
+Até nove criaturas de tamanho Médio o menor podem ficar
+dentro da cúpula com o jogador. A magia falha se na área
+estiver alguma criatura de tamanho Grande ou mais do que
+nove criaturas. Criaturas e objetos que ficaram dentro da
+cúpula quando o jogador lançou a magia, podem se mover
+através dela livremente. Todas as outras criaturas e objetos são
+barrados da passar através dela. Magias e outros efeitos
+mágicos não podem se estender além da cúpula ou ser lançados
+através dela. A atmosfera dentro dela é confortável e seca,
+independente do clima que estiver fora dela.
+Até o término da magia, o jogador pode comandar o interior
+da cúpula para que fique sob penumbra ou em total escuridão.
+A cúpula é opaca do lado de fora, com uma cor escolhida pelo
+jogador, mas é transparente pelo lado de dentro.
+* Padrão hipnótico: O jogador cria um padrão espiral de cores que ondula pelo ar
+dentro do alcance equivalente a um cubo de 9 metros (6
+quadrados) dentro do alcance.
+O padrão surge por um momento e então desaparece. Cada
+criatura na área que veja o padrão deve fazer um TR de
+Sabedoria. Se falhar, a criatura fica enfeitiçada enquanto durar a
+magia. Enquanto enfeitiçada por esta magia, a criatura está
+incapacitada e tem seu deslocamento reduzido para 0.
+A magia termina para uma criatura afetada se ela receber
+qualquer dano ou se alguém usar de uma ação para chacoalhar a
+criatura, tirando-a do seu estado de torpor.
+* Dificultar detecção: Enquanto durar a magia, o jogador esconde um alvo contra magias de
+adivinhação, que ele tenha tocado. O alvo pode ser uma criatura
+voluntária, um lugar ou um objeto que não seja maior do que 3 metros (2
+quadrados) em qualquer uma de suas dimensões. O alvo não pode ser
+encontrado por qualquer magia de adivinhação e nem percebido através
+de qualquer sensor de vidência mágica.
+
 
 # Referências
 [Drive do Vinicius](https://drive.google.com/drive/folders/0B763b2LwzE8TMFl0UVhqQWZIcWc)
