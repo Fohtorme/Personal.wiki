@@ -167,7 +167,7 @@ duração da magia, o efeito da magia é encerrado.
 
 ## 3º nível
 Total: 3
-Pequeno refugio de Leomund: Uma cúpula de força imóvel, dentro de um raio de 3 metros (2
+* Pequeno refugio de Leomund: Uma cúpula de força imóvel, dentro de um raio de 3 metros (2
 quadrados), surge, cercando e cobrindo o jogador, e permanece
 assim imóvel enquanto a magia durar. A magia se encerra se o
 jogador deixar a área.
