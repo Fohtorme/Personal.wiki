@@ -14,14 +14,92 @@ Pontos de vida: 45
 
 # Status
 * Força: 8 (-1)
-* Destreza: 15 (+2)
+* Destreza: 15 + 1 (+3)
 * Constituição: 14 (+2)
-* Inteligência: 9 (-1)
+* Inteligência: 9 + 1 (0)
 * Sabedoria: 9 (-1)
 * Carisma:  16 (+3)
 
 # Magias, talentos e habilidades
 ## Passivas
+* Atributo de Conjuração: Carisma é o
+atributo de conjuração.
+CD de resistência a magia = 8 + bônus de
+proficiência + mod de Carisma
+Ataque com magia = bônus de proficiência +
+mod de Carisma
+* Inspiração do Bardo (d6): Com uma ação
+bônus escolha uma criatura até 18 m que
+possa ouvi-lo. Ela ganha um dado de
+inspiração, d6. Uma vez, dentro de 10
+minutos, ela pode rolar o dado e
+adicionar o valor a uma rolagem de teste
+de atributo, ataque ou teste de resistência.
+Pode usar isso depois de rolar o d20, mas
+antes do Mestre dizer se foi bem sucedido
+ou não. Quando usado, ele é perdido.
+Uma criatura só pode ter um dado de
+inspiração por vez.
+Pode usar essa característica um
+numero de vezes igual seu mod de
+Carisma (mínimo 1). Recuperar todos os
+usos com um descanso longo.
+* Pau pra Toda Obra: Pode adicionar
+metade do seu bônus de proficiência,
+arredondado para baixo, em qualquer
+teste de atributo que faça onde não inclua
+ainda o seu bônus de proficiência.
+* Canção do Descanso (d6): Durante um
+descanso curto, faz uma canção. Você e
+qualquer criatura que possa lhe ouvir
+recupera 1d6 
+*Especialista: Escolha duas pericias que
+seja proficiente. Seu bônus de
+proficiência é dobrado em qualquer teste
+de resistência usando uma delas. 
+* Aumento de Atributo: Aumente um
+atributo em dois ou doiss em um
+(Máximo 20).
+(Destreza e inteligência)
+* Inspiração do Bardo (d8): O dado
+aumenta para um d8.
+* Fonte de Inspiração: Recupera todos os
+usos de Inspiração de Bardo com
+descanso curto ou longo.
+* Desencantador: Com uma ação pode
+iniciar uma atuação que dura até o fim
+do seu próximo turno. Por este tempo,
+você e criaturas aliadas até 9 m de você
+tem vantagem em testes de resistência
+contra se amedrontado ou encantado. A
+criatura deve ser capaz de ouvi-lo para
+ganhar este beneficio. A atuação termina
+antes se você ficar incapacitado, for
+silenciado ou resolver terminá-la (não
+gasta ação).
+* 3º Nível – Proficiência Bônus e Palavras
+Cortantes
+Você ganha proficiência em três perícias a sua
+escolha.
+Quando uma criatura a até 18 m que você
+possa ver fizer um ataque, teste de atributo ou
+rolagem de dano, você pode usar sua reação
+gastando um uso de Inspiração de Bardo.
+Role o dado e subtraia o valor da rolagem da
+criatura. Pode ser feito após a rolagem, mas
+antes de saber se a rolagem obteve sucesso ou
+não, ou antes de ser rolado o dano. A criatura
+fica imune a isso se não puder ouvi-lo ou for
+imune a se encantada.
+* 6º Nível – Segredos Mágicos Adicionais
+Escolha duas magias de qualquer classe,
+incluindo esta, e adicione às conhecidas.
+Devem ser de um nível você possa conjurar.
+Contam como magias de bardo e são incluídas
+no numero de magias conhecidas.
+
+* OOOOOOOOOOOOOOOOOOOO COLOCAR AS PERICIAS AQUIIIIIIIIIII OOOOOOOOOOOOO
+
 
 ## Especial
 
