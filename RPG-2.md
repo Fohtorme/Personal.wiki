@@ -26,21 +26,18 @@ Pontos de vida: 8 + mod Const. * lvl + 5 * (lvl -1)
 ## Especial
 
 ## Truques
-Total: ?
+Total: 3
 
 ## 1º nível
-Total: ?
+Total: 4
 
 
 ## 2º nível
-Total: ?
+Total: 3
 
 
 ## 3º nível
-Total: ?
-
-## 4º nível
-Total: ?
+Total: 3
 
 # Referências
 [Drive do Vinicius](https://drive.google.com/drive/folders/0B763b2LwzE8TMFl0UVhqQWZIcWc)
