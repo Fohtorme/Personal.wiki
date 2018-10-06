@@ -27,6 +27,8 @@ Pontos de vida: 45
 
 ## Truques
 Total: 3
+* Camaradas: Enquanto a magia durar, o jogador tem vantagem em todos os testes de Carisma, direcionados à uma criatura à escolha do jogador, que não seja hostil a ele. Quando a magia encerra, a criatura entende que o jogador usou de magia para influenciar seu estado de espírito, e logo se torna hostil ao jogador. Uma criatura propensa à violência talvez ataque o jogador. Outra criatura talvez possa buscar compensação de outra forma (como descrito pelo Mestre), dependendo da natureza da interação do jogador com ela.
+
 
 ## 1º nível
 Total: 4
