@@ -12,7 +12,7 @@ Bônus de proficiência: +3
 
 Pontos de vida: 45
 
-Classe de armadura: ??
+Classe de armadura: 14
 
 # Status
 * Força: 8 (-1)
