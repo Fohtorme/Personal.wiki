@@ -2,7 +2,7 @@
 
 Personagem: Zinem
 
-Level: 5
+Level: 6
 
 Raça: Humano
 
