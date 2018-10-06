@@ -90,6 +90,79 @@ adicionais para cada nível acima do 1º.
 
 ## 2º nível
 Total: 3
+* Detectar pensamentos: Enquanto a magia durar, o jogador pode ler o pensamento de certas
+criaturas. Quando o jogador lança a magia, usando uma ação em cada
+turno, até a magia encerrar, ele pode focar sua mente em qualquer criatura
+que ele possa ver no alcance de 9 metros (6 quadrados). Se a criatura
+escolhida tiver inteligência 3 ou menos, ou não seja capaz de falar nenhuma
+língua, a criatura não é afetada.
+O jogador inicialmente aprende a superfície dos pensamentos da criatura,
+o que estiver mais frequente na mente dela naquele momento. Como uma
+ação, o jogador pode ou focar sua atenção para os pensamentos de outra
+criatura, ou tentar sondar mais profundamente dentro da mente da mesma
+criatura. Se o jogador tentar sondar mais profundamente, o alvo deve fazer
+um TR de Sabedoria. Se falhar, o jogador ganha intuição sobre o raciocínio
+da criatura (se ela tiver), seu estado emocional e algo que fervilhe de modo
+significativo em sua mente (como algo com que o alvo se preocupa, ama ou
+odeia). Se o alvo tiver sucesso no TR, a magia se encerra. De todo modo, o
+alvo sabe que o jogador está tentando se aprofundar na sua mente, e, ao
+menos que o jogador foque sua atenção para os pensamentos de outra
+criatura, a criatura pode usar sua ação no seu próprio turno para fazer um
+teste de Inteligência contra o teste de Inteligência do jogador; se tiver
+sucesso, a magia se encerra.
+Perguntas verbais diretas feitas ao alvo naturalmente moldam o curso dos
+seus pensamentos, logo esta magia é particularmente efetiva como parte de
+um interrogatório.
+O jogador também pode usar esta magia para detectar a presença de
+criaturas pensantes que ele não possa ver. Quando o jogador lança a magia,
+ou como uma ação durante a duração da mesma, o jogador pode procurar
+por pensamentos a até 9 metros (6 quadrados) dele. A magia pode atravessar
+barreiras, mas 3 metros (2 quadrados) de pedra, 5cm de qualquer metal, que
+não chumbo, ou um fina chapa de chumbo, bloqueia a magia.
+O jogador não pode detectar uma criatura com inteligência 3 ou menor, ou
+que não seja capaz de falar nenhuma língua.
+Uma vez que o jogador tenha detectado a presença de uma criatura desate
+modo, ele pode ler seus pensamentos pelo restante da duração da magia,
+como descrito acima, mesmo que o jogador não possa ver a criatura, porém
+ela ainda deve estar dentro do alcance.
+* Acalmar emoções: O jogador tenta suprimir emoções fortes em um grupo de pessoas.
+Cada humanoide em um raio esférico de 6 metros (4 quadrados),
+centrado no ponto escolhido pelo jogador dentro do alcance deve
+fazer um TR de Carisma; uma criatura pode escolher falhar no teste
+de resistência se assim desejar. Se a criatura falhar, o jogador escolhe
+um dos dois seguintes efeitos.
+O jogador pode suprimir qualquer efeito que esteja causando ao
+alvo a condição de encantado ou assustado. Quando esta magia
+encerrar, qualquer efeito suprimido retorna, caso sua duração não
+tenha terminado nesse meio tempo.
+Alternativamente, o jogador pode causar um efeito de indiferença
+sobre criaturas, à escolha do jogador, que estejam relativamente
+hostis. Esta indiferença encerra se o alvo é atacado ou ferido por
+uma magia ou se ela testemunha qualquer um de seus aliados sendo
+ferido.
+Quando a magia encerra, a criatura se torna hostil novamente, a
+menos que o Mestre diga o contrário.
+* Sugestão: O jogador sugere um curso de atividade (limitado a uma sentença ou
+duas) e magicamente influencia uma criatura que possa ver dentro
+do alcance da magia, que possa escutá-lo e entende-lo. Criaturas que
+não podem ser encantadas são imunes a este efeito. A sugestão deve
+ser algo que de modo que soe como uma ação razoável. Pedir a uma
+criatura para se golpear, lançar-se a à uma ponta de uma lança,
+matar-se, ou fazer algo que seja obviamente prejudicial,
+automaticamente faz com que ela negue o efeito da magia.
+O alvo deve fazer um TR de Sabedoria. Em caso de falha, o alvo
+manterá o curso da ação sugerida o melhor que puder. O curso da
+ação sugerida pode permanecer pela duração inteira da magia. Se a
+atividade sugerida puder ser completada em um período curto de
+tempo, a magia encerra quando o alvo terminar o que foi pedido
+para fazer. O jogador também pode especificar condições que
+servirão como gatilho para uma ação em especial durante a duração
+da magia. Por exemplo, o jogador pode sugerir que um cavaleiro
+entregue seu cavalo de guerra ao primeiro mendigo que encontrar.
+Se a condição não ocorrer antes da magia terminar, a atividade não
+será feita.
+Se o jogador ou um de seus aliados machucarem o alvo durante a
+duração da magia, o efeito da magia é encerrado.
 
 
 ## 3º nível
