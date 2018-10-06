@@ -10,13 +10,13 @@ Classe: Bardo
 
 Bônus de proficiência: +3
 
-Pontos de vida: 43
+Pontos de vida: ??
 
 # Status
-* Força: 12 (+1)
+* Força: 8 (-1)
 * Destreza: 14 (+2)
-* Constituição: 14 (+2)
-* Inteligência: 12 (+1)
+* Constituição: 9 (-1)
+* Inteligência: 9 (-1)
 * Sabedoria: 16 (+3)
 * Carisma:  15 (+2)
 
