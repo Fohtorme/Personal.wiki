@@ -280,6 +280,23 @@ voluntária, um lugar ou um objeto que não seja maior do que 3 metros (2
 quadrados) em qualquer uma de suas dimensões. O alvo não pode ser
 encontrado por qualquer magia de adivinhação e nem percebido através
 de qualquer sensor de vidência mágica.
+* Proteção Contra Venenos (Segredos Mágicos Adicionais): 
+O jogador toca uma criatura. Se estiver envenenada, o jogador
+neutraliza o veneno. Se mais de um veneno afligir o alvo, o jogador
+neutraliza um veneno que ele saiba estar vigente, ou neutraliza uma
+aleatoriamente.
+Enquanto a magia durar, o alvo tem vantagem nos teste de
+resistência contra ser envenenado, e tem resistência a danos do tipo
+veneno.
+* Passo sem pegadas (Segredos Mágicos Adicionais): Um véu de sombras e silêncio irradia do jogador, mascarando ele e
+seus companheiros de serem detectados. Pela duração da magia,
+cada criatura que o jogador escolher a até 9 metros dele(6
+quadrados), incluindo o próprio, ganha +10 de bônus nos testes de
+Destreza (Furtividade) e não podem ser rastreados, exceto por meios
+mágicos. Uma criatura que recebe este bônus não deixa pra trás
+nenhuma pegada ou outros traços de sua passagem.
+
+
 
 
 # Referências
