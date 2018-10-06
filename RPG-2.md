@@ -6,7 +6,7 @@ Level: 5
 
 Raça: Humano
 
-Classe: Bardp
+Classe: Bardo
 
 Bônus de proficiência: +3
 
