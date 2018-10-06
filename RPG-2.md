@@ -14,11 +14,11 @@ Pontos de vida: 8 + mod Const. * lvl + 5 * (lvl -1)
 
 # Status
 * Força: 8 (-1)
-* Destreza: 14 (+2)
-* Constituição: 9 (-1)
+* Destreza: 15 (+2)
+* Constituição: 14 (+2)
 * Inteligência: 9 (-1)
-* Sabedoria: 16 (+3)
-* Carisma:  15 (+2)
+* Sabedoria: 9 (-1)
+* Carisma:  16 (+3)
 
 # Magias, talentos e habilidades
 ## Passivas
