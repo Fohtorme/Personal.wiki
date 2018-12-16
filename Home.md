@@ -10,6 +10,23 @@
 * git push
   * Send your changes for git repository;
 
+# Git certo
+* git init
+   * Create a local repository
+* git remote add [origin] [URL]
+   * Links the local git with the URL
+* git push [origin] [destiny]
+   * Send changes
+* git branch
+   * See branches
+* git branch [name]
+   * Create branches
+* git checkout
+   * Swap the branch
+* git pull download changes
+   
+
+
 # Unity
 # C#
 # Java
