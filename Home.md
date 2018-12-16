@@ -21,10 +21,11 @@
    * See branches
 * git branch [name]
    * Create branches
-* git checkout
+* git checkout [branch]
    * Swap the branch
-* git pull download changes
-   
+* git pull 
+   * Download changes
+   * Before the first pull, you need to set %editor% to true (set editor = [vscode-directory])
 
 
 # Unity
